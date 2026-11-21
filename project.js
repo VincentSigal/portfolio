@@ -40,4 +40,6 @@ export function initProjects() {
 `;
     });
     document.querySelector(".projects-grid").innerHTML = projects_html;
+    
+    document.querySelectorAll(".project-link")[1].textContent = "Voir le code sur GitHub";
 };

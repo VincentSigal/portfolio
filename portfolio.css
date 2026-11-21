@@ -450,7 +450,7 @@ h2 {
     margin-top: auto;
 }
 
-.projects-grid .project-card:nth-child(2) .project-links {
+.projects-grid .project-card:nth-child(2) .project-links .project-before-link {
     display: none;
 }
 

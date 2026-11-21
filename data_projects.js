@@ -13,7 +13,7 @@ export let projects = [
         description: "Projet en cours de réalisation dans le cadre de la formation pour le titre professionnel de Développeur Web & Web mobile. Annuaire de boîtes de nuit et soirées dans l'Hérault.",
         tags: ["HTML", "CSS", "JS", "Node.js"],
         link_before: "img/trouve_ta_boite_projet.png",
-        link_after: "https://www.folhfis.fr/",
+        link_after: "https://github.com/VincentSigal/Trouve-ta-bo-te",
     },
     {
         image: "img/Refonte_1cafecheznous.png",
